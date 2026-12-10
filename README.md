@@ -4,7 +4,7 @@ Application Nuxt 3 avec Tailwind CSS qui affiche les produits de FakeStore API.
 
 ## Lien de déploiement
 
-https://nuxt-tp-1-5bc8.netlify.app/products/1
+https://nuxt-tp-1-5bc8.netlify.app/
 
 ## Lancer en local
 
